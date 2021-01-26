@@ -1,1 +1,9 @@
-Welcome to the Repo-04 wiki!
+# Project name:
+
+### Semi-solid Dispensing Machine(Toothpaste, Shampoo and liquid hand wash)
+|Roll.no|Name|USN no|
+|---|--------|------|
+|208|Sulochana Ghodke|01fe20bme044|
+|213|Srinivas Kammar|01fe20bme049|
+|209|Chetan|01fe20bme045|
+||Kavya|
