@@ -1,6 +1,6 @@
-# 2. Conceptual Design and Product Architecture
+# 3. Conceptual Design and Product Architecture
 
-### 2.1 Establishing Functions
+### 3.1 Establishing Functions
 
 |Table 1: List of all identified function|
 |-----------------------------------|
