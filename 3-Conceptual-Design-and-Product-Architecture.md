@@ -8,7 +8,7 @@
 |S.no||Functions|
 |----|---|---------| 
 |1|System|sense the Object|
-|2||Hold the paste, Shampoo and water|
+|2||Hold the paste and Shampoo|
 |3||Display the type of semi-solid|
 |4||Read the semi-solid|
 |5||Display the quantity of paste|
@@ -21,3 +21,4 @@
 |12||Collect the paste|
 
 ### Function Tree
+
