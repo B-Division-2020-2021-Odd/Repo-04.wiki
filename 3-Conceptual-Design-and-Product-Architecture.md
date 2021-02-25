@@ -23,3 +23,7 @@
 ### Function Tree
 
 ![morphological chart](https://user-images.githubusercontent.com/77371146/109135931-9b985080-777d-11eb-9868-a88081954a6f.jpg)
+
+### Functional Clustering
+
+![functional Clustering](https://user-images.githubusercontent.com/77371146/109141149-68f15680-7783-11eb-94b6-c8afd63fed69.jpg)
