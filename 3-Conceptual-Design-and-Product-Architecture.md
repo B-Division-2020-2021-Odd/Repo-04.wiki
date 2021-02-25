@@ -33,3 +33,7 @@
 2. Data Unit
 3. Interface unit
 4. Dispensing
+
+### Establishing Means- Morphological Chart
+
+![morphological chart](https://user-images.githubusercontent.com/77371146/109143506-1feed180-7786-11eb-8349-07e8f0368de5.jpg)
