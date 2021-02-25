@@ -27,3 +27,9 @@
 ### Functional Clustering
 
 ![functional Clustering](https://user-images.githubusercontent.com/77371146/109141149-68f15680-7783-11eb-94b6-c8afd63fed69.jpg)
+
+### Sub System Identified
+1. Storage
+2. Data Unit
+3. Interface unit
+4. Dispensing
