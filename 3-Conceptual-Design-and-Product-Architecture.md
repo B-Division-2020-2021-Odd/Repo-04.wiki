@@ -44,3 +44,7 @@
                   ROBOTIC ARM
 
 ### Concept 2
+![Rack and Pinion](https://user-images.githubusercontent.com/77371146/109469844-99dbcf00-7a94-11eb-830a-ee8ea8123a5c.jpg)
+RACK AND PINION
+
+### Concept 3
