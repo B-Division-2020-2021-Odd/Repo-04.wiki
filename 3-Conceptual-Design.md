@@ -41,16 +41,18 @@
 ## Concept Generation 
 ### Concept 1
 ![Robotic arm](https://user-images.githubusercontent.com/77371146/109469152-aa3f7a00-7a93-11eb-9747-bd6b89934e04.jpg)
-                  ROBOTIC ARM
+                  **ROBOTIC ARM**
+
 
 ### Concept 2
 ![Rack and Pinion](https://user-images.githubusercontent.com/77371146/109469844-99dbcf00-7a94-11eb-830a-ee8ea8123a5c.jpg)
-RACK AND PINION
+**RACK AND PINION**
+
 
 ### Concept 3
 ![Threading](https://user-images.githubusercontent.com/77371146/109470543-939a2280-7a95-11eb-9d82-57bbdc24230a.jpg)
-THREADING
+**THREADING**
 
 ### Concept 4
 ![Crank slider](https://user-images.githubusercontent.com/77371146/109471144-5a15e700-7a96-11eb-8b95-fe8bc32a015e.jpg)
-CRANK SLIDER
+**CRANK SLIDER**
