@@ -8,17 +8,16 @@
 |S.no||Functions|
 |----|---|---------| 
 |1|System|sense the Object|
-|2||Hold the paste and Shampoo|
-|3||Display the type of semi-solid|
-|4||Read the semi-solid|
-|5||Display the quantity of paste|
-|6||Sense the brush|
-|7||Dispense the paste|
-|8||Indication of low level of paste|
-|9||Refilling the bottle|
-|10|User's|Selecting the type of semi-solid|
-|11||selecting the quantity of paste|
-|12||Collect the paste|
+|2||Hold the Shampoo and Hand wash|
+|3||Read the semi-solid|
+|4||Display the quantity of paste|
+|5||Sense the brush or palm|
+|6||Dispense the paste|
+|7||Indication of low level of paste|
+|8|User's|Selecting the type of semi-solid|
+|9||selecting the quantity of paste|
+|10||Collect the paste|
+|11| Refilling the bottle|
 
 ### Function Tree
 
@@ -56,3 +55,5 @@
 ### Concept 4
 ![Crank slider](https://user-images.githubusercontent.com/77371146/109471144-5a15e700-7a96-11eb-8b95-fe8bc32a015e.jpg)
 **CRANK SLIDER**
+
+**The finalized concept is: Concept is Rack and Pinion**
