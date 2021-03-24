@@ -56,4 +56,4 @@
 ![Crank slider](https://user-images.githubusercontent.com/77371146/109471144-5a15e700-7a96-11eb-8b95-fe8bc32a015e.jpg)
 **CRANK SLIDER**
 
-**The finalized concept is: Concept is Rack and Pinion**
+**The finalized concept is: Concept 2 (Rack and Pinion)**
