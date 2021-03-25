@@ -1,6 +1,6 @@
 # Project name:
 
-### Semi-solid Dispensing Machine(Toothpaste, Shampoo and liquid hand wash)
+### Semi-solid Dispensing Machine( Shampoo and liquid hand wash)
 |Roll.no|Name|USN no|
 |---|--------|------|
 |208|Sulochana Ghodke|01fe20bme044|
