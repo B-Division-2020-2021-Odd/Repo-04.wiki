@@ -17,7 +17,7 @@
 |8|User's|Selecting the type of semi-solid|
 |9||selecting the quantity of paste|
 |10||Collect the paste|
-|11| Refilling the bottle|
+|11|| Refilling the bottle|
 
 ### Function Tree
 
