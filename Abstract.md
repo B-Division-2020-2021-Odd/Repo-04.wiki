@@ -1,0 +1,3 @@
+# OVERVIEW
+
+Our need Statement was "Semi solid dispensing machine". We as a team wanted to come up with a different kind of a project for all the Manual dispenser machine. Our project is **Wall mounted Automatic Shampoo and liquid Hand Wash Dispenser Machine**, also known as touch less dispenser, are those dispensers which uses sensor technology to dispense the semi-solids in your hands and hence dispense a controlled amount of soap and hand wash solution. This touchless operation, which makes people fearless and more safety about sanitization process. 
